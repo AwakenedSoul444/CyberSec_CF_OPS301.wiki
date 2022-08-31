@@ -1,4 +1,6 @@
 Abel Ortega
 08/28/2022
 
+A domain controller allows an administrator to control the Group Policies of all the machines within its network. This means that admins can set permissions or denials to certain computer operations that really depend on a variety of factors. These can vary from organization to organization and are generally used to limit computer use to only the job function that is assigned to the user who is on the specific computer. A work group is similar to a domain controller in a sense that it connects local devices together but there are no admins setting permissions or deploying policies to the machines. Its generally a free and open system.
 
+There are many ways that our DNS can be attacked and infiltrated to take down our networks or hijack information, even making our machines zombie slaves to perform work for remote servers in random places. These types of attacks are fairly sophisticated but measures can always be implemented to limit the amount of exposure to allow an attack from potentially creating chaos. Implementing certain firewall rules and DNS securities, and updating software and drivers will usually be a helpful preventative maintenance procedure. Keeping things up to date and secure with only unique configurations and secure server connections will minimize any sort of "holes" for vulnerability. 
