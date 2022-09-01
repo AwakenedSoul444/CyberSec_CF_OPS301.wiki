@@ -1,0 +1,4 @@
+Abel Ortega
+08/31/2022
+
+Active Directory is a database with services that connects users along the network with resources they need to get work done. An administrator may utilize Active Directory to create user accounts, remove them, or update passwords. They are able to edit end user information and allow access to individuals depending on the hierarchy of level access that they are granted. Active Directory can also be used to setup print file sharing to allow networked users to access folder across the organization for saving forms and printing. Scan to file configurations will usually be configured within AD to allow access to the network folders where the scanned files will copy to. There are many other functions that reside within AD, essentially it is used to manage users, their machines, and permissions across a network.
