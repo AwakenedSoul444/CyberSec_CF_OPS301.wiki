@@ -1,0 +1,4 @@
+Abel Ortega
+09/1/2022
+
+Group Policies are sets of instructions created by Administrators utilizing the Microsoft Management Console. By deploying machines withing an Organizational Unit, Companies can ensure that their systems can benefit from enhanced security. A few of the added security protocols that can be added to limit Cyber Attacks, whether internal or external are locking certain applications, limiting website access, requiring administrator permissions before continuing a certain operation, setting password complexities and time frames for those passwords to expire. Active Directory environments can batch users, files, folders, and more into groups which can then receive specific GPO depending title, seniority, or any other reason relevant to the necessity. 
