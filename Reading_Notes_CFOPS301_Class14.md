@@ -1,0 +1,17 @@
+A port scanner is a computer program that checks a network port for one of three possible states: open, closed, or filtered.
+
+Port Scanner is a useful tool for diagnosing network and connection problems. However, attackers use port scanners to identify potential intrusion points and see what devices they use on the network, such as firewalls, proxy servers, or VPN servers.
+A port scanner sends a network connection request to a specific TCP or UDP port on your computer and records the response. Therefore, the port scanner sends network data packets to the port to determine its current status. To verify that your web server is working properly, check the status of port 80 on that server and make sure it is open and listening. Status can help network engineers diagnose network or application connectivity issues, or help find potential ports that attackers can use to break into your network.
+What is a gate? A port is a virtual location (in short) where a network connection begins and ends. More information is needed for a more detailed explanation. Each computer has two types of network ports (65,536 each for a total of 131,082 network ports).
+
+TCP and UDP
+
+Each computer has an Internet Protocol (IP) address that tells the network which computer to send the packet to. When sending a packet to an IP address, the computer knows which port to forward the packet to based on the application or the contents of the packet. Any service running on the computer must "listen" on the specified port.
+
+The first 1023 TCP ports are well-known ports reserved for applications such as FTP(21), HTTP(80), or SSH(22), and the Internet Assigned Numbers Authority (IANA) reserves this point for standardized storage. TCP ports 1024 – 49151 can be used for services or applications and can be registered with IANA to be considered semi-reserved. Port 49152 and above is free. Port search allows you to identify and close all the vulnerabilities that the attacker can use.
+
+Active port scan is a good habit to be repeated according to a regular program. Also, review all open ports and ensure that the ports are being used correctly and that all applications using open ports are secure and protected from known vulnerabilities.
+
+Proactively run port scans to detect and close potential vulnerabilities that malicious actors could exploit. Proactive port scanning is a good habit to repeat regularly. Also, check all open ports and make sure they are being used correctly and that all applications using open ports are safe and protected from known vulnerabilities. Running port scans without authentication can be considered an aggressive operation, and being on a shared network can scan systems that cannot be controlled, which is bad.
+
+Port scanning is an important part of building a strong defense against cyber attacks. Attackers also use port scanning. You have to beat them to the limit, eliminate potential attack vectors and make their lives as difficult as possible. But protecting your surroundings is only part of the battle. You need to protect and monitor your data with the same perimeter that you protect and monitor ports. The Varonis Data Security Platform protects your data by building an internal barrier to your most sensitive data and then monitoring any activity that might affect that data.
