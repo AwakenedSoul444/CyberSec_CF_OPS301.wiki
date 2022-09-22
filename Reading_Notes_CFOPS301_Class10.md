@@ -1,0 +1,7 @@
+VPN Tunnels are used to access resources that are usually based in separate location via remote access. There are three types of VPNs, Intranet, Extranet, and Remote Access VPN. A large part in identifying which VPN should be used for you or your specific organization will be how many users exist, how many sites are available that need connection, and the amount of files/data and security access are allowed for transfer or viewing.
+
+Typically a Remote VPN Tunnel allows one to connect to a Host Machine via remote software once the VPN security connection has been established. This can be very useful when working off site to allow a user to retrieve or modify files from a central work location, remotely.
+
+Intranet VPNs essentially combines multiples LANs to create a WAN. Different offices within an organization may have differing security settings or processes, so by enabling VPN each site can be unique to its own standard and still allow for a connection as if a user was in multiple offices at once. 
+
+Exranet VPNs allow companies that vastly different processes of security standards to effectively and safely communicate with one another. The primary reason for this would allow companies to collaborate safely by whatever distance necessary and still prevent proprietary data from potentially being breached.
